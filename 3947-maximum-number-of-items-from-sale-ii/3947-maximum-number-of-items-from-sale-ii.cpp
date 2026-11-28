@@ -1,9 +1,3 @@
-#include <vector>
-#include <algorithm>
-#include <numeric>
-
-using namespace std;
-
 class Solution {
 public:
     int maximumSaleItems(vector<vector<int>>& items, int budget) {
@@ -20,8 +14,6 @@ public:
         for (const auto& item : items) {
             factor_cnt[item[0]] += 1;
         }
-
-        // total_with_factor[d] = count of items whose factor is a multiple of d
         vector<long long> total_with_factor(max_factor + 1, 0);
         for (int d = 1; d <= max_factor; ++d) {
             for (int m = d; m <= max_factor; m += d) {
@@ -29,7 +21,6 @@ public:
             }
         }
 
-        // Only consider boosted pairs where price <= 2 * min_price
         vector<pair<long long, long long>> boosts;
         boosts.reserve(n);
         for (int i = 0; i < n; ++i) {
