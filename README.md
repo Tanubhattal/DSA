@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Tanubhattal/DSA/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Tanubhattal/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Tanubhattal/DSA/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Tanubhattal/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Tanubhattal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Tanubhattal/DSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Tanubhattal/DSA/tree/master/0509-fibonacci-number) |
@@ -726,4 +727,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tanubhattal/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tanubhattal/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
